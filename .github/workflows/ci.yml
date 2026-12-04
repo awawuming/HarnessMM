@@ -43,6 +43,7 @@ jobs:
           node-version: '24'
       - run: npm ci --prefix pi-harnessmm --ignore-scripts --no-audit --no-fund
       - run: npm run typecheck --prefix pi-harnessmm
+      - run: npm audit --prefix pi-harnessmm --audit-level=high
       - run: node --test pi-harnessmm/tests/*.test.ts
       - run: npm ci --prefix tests/desktop-host-deps --ignore-scripts --no-audit --no-fund
       - run: ln -s ../../tests/desktop-host-deps/node_modules dsh-plugin/harnessmm-desktop/node_modules

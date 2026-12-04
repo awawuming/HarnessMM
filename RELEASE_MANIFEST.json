@@ -1,6 +1,6 @@
 {
   "schema": "harnessmm-current-release/v1",
-  "parent_commit": "ea66414217155c87db7cdfc9b9ea50fdb641e75b",
+  "parent_commit": "66ec0c1e5aca5f6547fc6d85385f1f00785c8f34",
   "historical_manifest_sha256": "447523cb288476067e2e36e25dc89eeca1329d7052589a16d2803d1bfebc02cb",
   "hash_contract": "SHA-256 of exact checked-out bytes; checkout text uses LF",
   "files": [
@@ -10,7 +10,7 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "945a8914ad5357ef2150927671d386b942e932988657a53559615f701ea4d494"
+      "sha256": "9bf5fdded6df2e272404162957f580903df489516b14c03957c827df00bdb9bc"
     },
     {
       "path": ".gitignore",
@@ -1146,7 +1146,7 @@
     },
     {
       "path": "pi-harnessmm/package-lock.json",
-      "sha256": "000a03e08ebd7c507e3ef28af67a8c7c3e1416f3f34e820e3d8faf35afdef8e0"
+      "sha256": "c0c5e96032181b1eb9dce4e8722840f22aeeba227ca9ab04d0b342287473a180"
     },
     {
       "path": "pi-harnessmm/package.json",
