@@ -1,6 +1,6 @@
 {
   "schema": "harnessmm-current-release/v1",
-  "parent_commit": "66ec0c1e5aca5f6547fc6d85385f1f00785c8f34",
+  "parent_commit": "79c1614c9644d180802a5a9c526b71b420b7f2e8",
   "historical_manifest_sha256": "447523cb288476067e2e36e25dc89eeca1329d7052589a16d2803d1bfebc02cb",
   "hash_contract": "SHA-256 of exact checked-out bytes; checkout text uses LF",
   "files": [
@@ -1146,11 +1146,11 @@
     },
     {
       "path": "pi-harnessmm/package-lock.json",
-      "sha256": "c0c5e96032181b1eb9dce4e8722840f22aeeba227ca9ab04d0b342287473a180"
+      "sha256": "0025e4f55fa60cf3235a30c4fdb83594e447badd5ff5d0c2f2f533b8bbf1aa47"
     },
     {
       "path": "pi-harnessmm/package.json",
-      "sha256": "8f824667ce5f792a27db9833cacb758e9e7fac7c0dd88c96a68bbec73badee6f"
+      "sha256": "59b1f5197fa24b3072c41406fdf952d6e474f02493778cfe7fd8bcfbf2d10863"
     },
     {
       "path": "pi-harnessmm/scripts/parity-check.mjs",

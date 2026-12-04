@@ -53,5 +53,9 @@
   "engines": {
     "node": ">=22.19.0",
     "pi": ">=1.4.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "minimatch": "11.0.9"
   }
 }
