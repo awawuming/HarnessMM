@@ -692,9 +692,14 @@ def load_protocol(root: Path) -> dict[str, Any]:
     verify_self_hash(value, label="protocol")
     if value.get("schema_version") != PROTOCOL_SCHEMA:
         raise RuntimeError("unsupported protocol schema")
-    if file_sha256(Path(__file__).resolve()) != value["execution"]["runner_sha256"]:
+    execution = value.get("execution")
+    if not isinstance(execution, Mapping):
+        raise RuntimeError("protocol is missing the execution block")
+    if file_sha256(Path(__file__).resolve()) != execution.get("runner_sha256"):
         raise RuntimeError("runner differs from frozen source SHA-256")
-    expected_provenance = value["execution"]["provenance_source_sha256"]
+    expected_provenance = execution.get("provenance_source_sha256")
+    if not isinstance(expected_provenance, str):
+        raise RuntimeError("protocol is missing the frozen provenance helper digest")
     for path in (
         Path(source_provenance.__file__).resolve(),
         root / "source_snapshot" / "harnessmm" / "source_provenance.py",

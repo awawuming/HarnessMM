@@ -126,10 +126,10 @@ def build_skill_prompt(skill_content: str) -> str:
 def usage_fields(response: Mapping[str, Any]) -> tuple[int, int, int]:
     parsed = parse_usage(response)
     if parsed.status != "KNOWN":
-        raise ValueError(
-            f"actor token usage is {parsed.status}"
-            + (f": {parsed.issue}" if parsed.issue else "")
-        )
+        message = f"actor token usage is {parsed.status}" + (f": {parsed.issue}" if parsed.issue else "")
+        if parsed.issue == "total does not equal input plus output":
+            raise RuntimeError(message)
+        raise ValueError(message)
     return parsed.input_tokens, parsed.output_tokens, parsed.total_tokens
 
 

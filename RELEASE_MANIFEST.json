@@ -1,6 +1,6 @@
 {
   "schema": "harnessmm-current-release/v1",
-  "parent_commit": "79c1614c9644d180802a5a9c526b71b420b7f2e8",
+  "parent_commit": "2de376cfc181ae0060d949beb95358e5e248aa2d",
   "historical_manifest_sha256": "447523cb288476067e2e36e25dc89eeca1329d7052589a16d2803d1bfebc02cb",
   "hash_contract": "SHA-256 of exact checked-out bytes; checkout text uses LF",
   "files": [
@@ -158,7 +158,7 @@
     },
     {
       "path": "harnessmm/evaluation/deployment_token_accounting.py",
-      "sha256": "fca5dde5b5f4494912ab49184f34bb867dd5477211d9913d9ef9a29da8d55936"
+      "sha256": "01238f985d73bce6ce10ea17fbba5bd3dae69a8eb84208835f0168db0bcbe109"
     },
     {
       "path": "harnessmm/evaluation/dual_quality_cost.py",
@@ -1766,7 +1766,7 @@
     },
     {
       "path": "scripts/run_searchqa_residual_meta_campaign.py",
-      "sha256": "a04bbbd9a84ffa1c763c1a878bc21ecc3197384a2219b49fa0c0ba6bd5ee5cbd"
+      "sha256": "b242e41d3feec21ec57b0c4dccf16f3a89fda5ac00f0ae4830b35f12f05b426d"
     },
     {
       "path": "scripts/run_searchqa_span_union.py",
@@ -1979,6 +1979,10 @@
     {
       "path": "tests/test_aime_domain_solver.py",
       "sha256": "7864d43ce840680e06b6314f887cfab2b98906c4a37652a5c6912b3f70c72051"
+    },
+    {
+      "path": "tests/test_audit_residual_gaps.py",
+      "sha256": "9fdda8eb713d68eabb64c3c94f9c6fdcf69f6e0a6c16c6c42a8bdb83e077aaae"
     },
     {
       "path": "tests/test_benchmark_partition.py",
