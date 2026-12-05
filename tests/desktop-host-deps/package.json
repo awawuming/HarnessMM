@@ -1,0 +1,8 @@
+{
+  "name": "harnessmm-desktop-host-tests",
+  "private": true,
+  "version": "0.0.0",
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.18.4"
+  }
+}

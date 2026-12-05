@@ -33,3 +33,18 @@ jobs:
       - run: python examples/harness_boundaries.py
       - run: python reproduction/run_all.py
       - run: python -m build
+
+  adapter-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix pi-harnessmm --ignore-scripts --no-audit --no-fund
+      - run: npm run typecheck --prefix pi-harnessmm
+      - run: npm audit --prefix pi-harnessmm --audit-level=high
+      - run: node --test pi-harnessmm/tests/*.test.ts
+      - run: npm ci --prefix tests/desktop-host-deps --ignore-scripts --no-audit --no-fund
+      - run: ln -s ../../tests/desktop-host-deps/node_modules dsh-plugin/harnessmm-desktop/node_modules
+      - run: node --test dsh-plugin/harnessmm-desktop/test/controller.test.mjs dsh-plugin/harnessmm-desktop/test/host.test.mjs

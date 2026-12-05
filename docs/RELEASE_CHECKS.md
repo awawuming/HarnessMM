@@ -81,3 +81,14 @@ Verify extracted source hashes from the checkout with:
 ```bash
 python scripts/verify_release.py
 ```
+# Current source and historical evidence
+
+`python scripts/verify_release.py` verifies the exact current source bytes in
+`RELEASE_MANIFEST.json`, the unchanged hash of historical `SOURCE_MANIFEST.json`,
+and the archived HumanEval reference files. The historical manifest describes
+the original extraction, not subsequently repaired working sources.
+
+For a new reviewed release, create a new commitment with
+`python scripts/freeze_release.py --output <new-manifest-path>` and review its
+diff before promoting it to `RELEASE_MANIFEST.json`. The command uses exclusive
+creation and never overwrites an existing file. CI never regenerates manifests.
